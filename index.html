@@ -116,19 +116,20 @@
       padding: 0 16px;
     }
 
-    /* Barra superior con mezcla #00fff7, #0761b5 y degradado oscuro */
+    /* #0761b5 y #00fff7 encontrándose al centro para formar azul cielo y degradarse hacia abajo */
     .top-bar {
       position: relative;
+      background-color: #060d17;
       background:
-        radial-gradient(ellipse 65% 180px at 18% 20%, rgba(0, 255, 247, 0.34) 0%, rgba(0, 255, 247, 0.10) 48%, transparent 78%),
-        radial-gradient(ellipse 65% 200px at 82% 20%, rgba(7, 97, 181, 0.42) 0%, rgba(7, 97, 181, 0.12) 50%, transparent 80%),
-        radial-gradient(ellipse 70% 220px at 50% 0%, rgba(255, 0, 128, 0.18) 0%, rgba(0, 0, 0, 0) 68%),
-        linear-gradient(180deg, rgba(16, 36, 62, 0.92) 0%, rgba(6, 18, 28, 0.88) 100%);
+        radial-gradient(ellipse 68% 190px at 36% 25%, rgba(7, 97, 181, 0.56) 0%, rgba(7, 97, 181, 0.22) 46%, transparent 78%),
+        radial-gradient(ellipse 68% 190px at 64% 25%, rgba(0, 255, 247, 0.42) 0%, rgba(0, 255, 247, 0.16) 46%, transparent 78%),
+        radial-gradient(ellipse 52% 160px at 50% 35%, rgba(56, 189, 248, 0.34) 0%, rgba(7, 97, 181, 0.12) 55%, transparent 80%),
+        linear-gradient(180deg, rgba(7, 97, 181, 0.42) 0%, rgba(0, 255, 247, 0.14) 45%, rgba(6, 13, 23, 0.94) 100%);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       color: var(--white);
       font-size: 13.5px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
     }
 
     .top-bar__inner {
@@ -159,7 +160,7 @@
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.1);
       color: #ffffff;
-      border: 1px solid rgba(0, 255, 247, 0.45);
+      border: 1px solid rgba(56, 189, 248, 0.45);
       font-family: 'Montserrat', sans-serif;
       font-weight: 700;
       font-size: 12px;
@@ -246,7 +247,7 @@
       display: none;
     }
 
-    /* Barra de Menú con degradado #00fff7 + #0761b5 + base oscura */
+    /* Barra de Menú con degradado #0761b5 + #00fff7 al centro hacia abajo */
     .nav-wrapper {
       position: sticky;
       top: 10px;
@@ -258,14 +259,15 @@
     .nav-inner {
       pointer-events: auto;
       max-width: 1180px;
+      background-color: #060d17;
       background:
-        radial-gradient(ellipse 65% 180px at 18% 20%, rgba(0, 255, 247, 0.34) 0%, rgba(0, 255, 247, 0.10) 48%, transparent 78%),
-        radial-gradient(ellipse 65% 200px at 82% 20%, rgba(7, 97, 181, 0.42) 0%, rgba(7, 97, 181, 0.12) 50%, transparent 80%),
-        radial-gradient(ellipse 70% 220px at 50% 0%, rgba(255, 0, 128, 0.18) 0%, rgba(0, 0, 0, 0) 68%),
-        linear-gradient(180deg, rgba(16, 36, 62, 0.94) 0%, rgba(6, 18, 28, 0.96) 100%);
+        radial-gradient(ellipse 68% 190px at 36% 25%, rgba(7, 97, 181, 0.56) 0%, rgba(7, 97, 181, 0.22) 46%, transparent 78%),
+        radial-gradient(ellipse 68% 190px at 64% 25%, rgba(0, 255, 247, 0.42) 0%, rgba(0, 255, 247, 0.16) 46%, transparent 78%),
+        radial-gradient(ellipse 52% 160px at 50% 35%, rgba(56, 189, 248, 0.34) 0%, rgba(7, 97, 181, 0.12) 55%, transparent 80%),
+        linear-gradient(180deg, rgba(7, 97, 181, 0.42) 0%, rgba(0, 255, 247, 0.14) 45%, rgba(6, 13, 23, 0.96) 100%);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.24);
       border-radius: 16px;
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.38);
       padding: 6px 14px;
@@ -338,7 +340,7 @@
     }
 
     .nav-menu > li > a.nav-cta-pill {
-      background: rgba(6, 18, 28, 0.65);
+      background: rgba(6, 13, 23, 0.72);
       color: #ffffff;
       font-weight: 700;
       border: 1px solid rgba(0, 255, 247, 0.45);
@@ -358,12 +360,14 @@
       top: 100%;
       left: 0;
       min-width: 270px;
+      background-color: #060d17;
       background:
-        radial-gradient(ellipse 80% 140px at 20% 10%, rgba(0, 255, 247, 0.24) 0%, transparent 75%),
-        radial-gradient(ellipse 80% 140px at 80% 10%, rgba(7, 97, 181, 0.34) 0%, transparent 75%),
-        linear-gradient(180deg, rgba(16, 36, 62, 0.98) 0%, rgba(6, 18, 28, 0.98) 100%);
+        radial-gradient(ellipse 75% 150px at 36% 20%, rgba(7, 97, 181, 0.56) 0%, transparent 78%),
+        radial-gradient(ellipse 75% 150px at 64% 20%, rgba(0, 255, 247, 0.42) 0%, transparent 78%),
+        radial-gradient(ellipse 60% 130px at 50% 30%, rgba(56, 189, 248, 0.34) 0%, transparent 80%),
+        linear-gradient(180deg, rgba(7, 97, 181, 0.42) 0%, rgba(6, 13, 23, 0.98) 100%);
       backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.24);
       list-style: none;
       border-radius: 14px;
       box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5);
@@ -1093,15 +1097,16 @@
       }
 
       .nav-inner {
+        background-color: #060d17;
         background:
-          radial-gradient(ellipse 75% 160px at 18% 20%, rgba(0, 255, 247, 0.34) 0%, rgba(0, 255, 247, 0.10) 48%, transparent 78%),
-          radial-gradient(ellipse 75% 180px at 82% 20%, rgba(7, 97, 181, 0.42) 0%, rgba(7, 97, 181, 0.12) 50%, transparent 80%),
-          radial-gradient(ellipse 80% 200px at 50% 0%, rgba(255, 0, 128, 0.18) 0%, rgba(0, 0, 0, 0) 68%),
-          linear-gradient(180deg, rgba(16, 36, 62, 0.96) 0%, rgba(6, 18, 28, 0.98) 100%);
+          radial-gradient(ellipse 72% 160px at 36% 25%, rgba(7, 97, 181, 0.56) 0%, rgba(7, 97, 181, 0.22) 46%, transparent 78%),
+          radial-gradient(ellipse 72% 160px at 64% 25%, rgba(0, 255, 247, 0.42) 0%, rgba(0, 255, 247, 0.16) 46%, transparent 78%),
+          radial-gradient(ellipse 56% 140px at 50% 35%, rgba(56, 189, 248, 0.34) 0%, rgba(7, 97, 181, 0.12) 55%, transparent 80%),
+          linear-gradient(180deg, rgba(7, 97, 181, 0.42) 0%, rgba(0, 255, 247, 0.14) 45%, rgba(6, 13, 23, 0.98) 100%);
         border-radius: 0;
         border-left: 0;
         border-right: 0;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+        border-bottom: 1px solid rgba(56, 189, 248, 0.24);
         justify-content: space-between;
         padding: 8px 14px;
       }
@@ -1122,13 +1127,14 @@
         right: 0;
         width: min(320px, 86vw);
         height: 100vh;
+        background-color: #060d17;
         background:
-          radial-gradient(ellipse 80% 220px at 18% 12%, rgba(0, 255, 247, 0.34) 0%, rgba(0, 255, 247, 0.10) 48%, transparent 78%),
-          radial-gradient(ellipse 80% 240px at 82% 18%, rgba(7, 97, 181, 0.42) 0%, rgba(7, 97, 181, 0.12) 50%, transparent 80%),
-          radial-gradient(ellipse 85% 260px at 50% 0%, rgba(255, 0, 128, 0.18) 0%, rgba(0, 0, 0, 0) 68%),
-          linear-gradient(180deg, rgba(16, 36, 62, 0.98) 0%, rgba(6, 18, 28, 0.99) 100%);
+          radial-gradient(ellipse 75% 220px at 36% 16%, rgba(7, 97, 181, 0.56) 0%, rgba(7, 97, 181, 0.22) 46%, transparent 78%),
+          radial-gradient(ellipse 75% 220px at 64% 16%, rgba(0, 255, 247, 0.42) 0%, rgba(0, 255, 247, 0.16) 46%, transparent 78%),
+          radial-gradient(ellipse 58% 180px at 50% 24%, rgba(56, 189, 248, 0.34) 0%, rgba(7, 97, 181, 0.12) 55%, transparent 80%),
+          linear-gradient(180deg, rgba(7, 97, 181, 0.42) 0%, rgba(0, 255, 247, 0.14) 36%, rgba(6, 13, 23, 0.99) 100%);
         backdrop-filter: blur(14px);
-        border-left: 1px solid rgba(255, 255, 255, 0.14);
+        border-left: 1px solid rgba(56, 189, 248, 0.24);
         flex-direction: column;
         justify-content: flex-start;
         align-items: stretch;
@@ -1210,7 +1216,7 @@
         display: none;
         position: static;
         box-shadow: none;
-        background: rgba(6, 18, 28, 0.65);
+        background: rgba(6, 13, 23, 0.72);
         border: 1px solid rgba(255, 255, 255, 0.12);
         margin-top: 6px;
         padding: 6px;
