@@ -116,18 +116,19 @@
       padding: 0 16px;
     }
 
-    /* Barra superior: azul cielo en esquina, verde cian al centro, sin línea cian inferior */
+    /* Barra superior con mezcla #00fff7, #0761b5 y degradado oscuro */
     .top-bar {
       position: relative;
       background:
-        radial-gradient(circle at 0% 0%, rgba(56, 189, 248, 0.45), transparent 44%),
-        radial-gradient(circle at 50% 50%, rgba(0, 255, 247, 0.34), transparent 52%),
-        linear-gradient(90deg, rgba(22, 54, 138, 0.92) 0%, rgba(23, 92, 131, 0.88) 50%, rgba(22, 54, 138, 0.92) 100%);
+        radial-gradient(ellipse 65% 180px at 18% 20%, rgba(0, 255, 247, 0.34) 0%, rgba(0, 255, 247, 0.10) 48%, transparent 78%),
+        radial-gradient(ellipse 65% 200px at 82% 20%, rgba(7, 97, 181, 0.42) 0%, rgba(7, 97, 181, 0.12) 50%, transparent 80%),
+        radial-gradient(ellipse 70% 220px at 50% 0%, rgba(255, 0, 128, 0.18) 0%, rgba(0, 0, 0, 0) 68%),
+        linear-gradient(180deg, rgba(16, 36, 62, 0.92) 0%, rgba(6, 18, 28, 0.88) 100%);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       color: var(--white);
       font-size: 13.5px;
-      border-bottom: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     }
 
     .top-bar__inner {
@@ -156,9 +157,9 @@
       gap: 7px;
       padding: 5px 13px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.1);
       color: #ffffff;
-      border: 1px solid rgba(56, 189, 248, 0.55);
+      border: 1px solid rgba(0, 255, 247, 0.45);
       font-family: 'Montserrat', sans-serif;
       font-weight: 700;
       font-size: 12px;
@@ -200,8 +201,8 @@
       align-items: center;
       justify-content: center;
       color: var(--white);
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(7, 97, 181, 0.45);
       font-size: 13px;
     }
 
@@ -245,7 +246,7 @@
       display: none;
     }
 
-    /* Barra de Menú en color negro */
+    /* Barra de Menú con degradado #00fff7 + #0761b5 + base oscura */
     .nav-wrapper {
       position: sticky;
       top: 10px;
@@ -257,10 +258,14 @@
     .nav-inner {
       pointer-events: auto;
       max-width: 1180px;
-      background: #090b0f;
+      background:
+        radial-gradient(ellipse 65% 180px at 18% 20%, rgba(0, 255, 247, 0.34) 0%, rgba(0, 255, 247, 0.10) 48%, transparent 78%),
+        radial-gradient(ellipse 65% 200px at 82% 20%, rgba(7, 97, 181, 0.42) 0%, rgba(7, 97, 181, 0.12) 50%, transparent 80%),
+        radial-gradient(ellipse 70% 220px at 50% 0%, rgba(255, 0, 128, 0.18) 0%, rgba(0, 0, 0, 0) 68%),
+        linear-gradient(180deg, rgba(16, 36, 62, 0.94) 0%, rgba(6, 18, 28, 0.96) 100%);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 16px;
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.38);
       padding: 6px 14px;
@@ -333,7 +338,7 @@
     }
 
     .nav-menu > li > a.nav-cta-pill {
-      background: #141820;
+      background: rgba(6, 18, 28, 0.65);
       color: #ffffff;
       font-weight: 700;
       border: 1px solid rgba(0, 255, 247, 0.45);
@@ -353,7 +358,10 @@
       top: 100%;
       left: 0;
       min-width: 270px;
-      background: #0b0e14;
+      background:
+        radial-gradient(ellipse 80% 140px at 20% 10%, rgba(0, 255, 247, 0.24) 0%, transparent 75%),
+        radial-gradient(ellipse 80% 140px at 80% 10%, rgba(7, 97, 181, 0.34) 0%, transparent 75%),
+        linear-gradient(180deg, rgba(16, 36, 62, 0.98) 0%, rgba(6, 18, 28, 0.98) 100%);
       backdrop-filter: blur(14px);
       border: 1px solid rgba(255, 255, 255, 0.14);
       list-style: none;
@@ -1085,11 +1093,15 @@
       }
 
       .nav-inner {
-        background: #090b0f;
+        background:
+          radial-gradient(ellipse 75% 160px at 18% 20%, rgba(0, 255, 247, 0.34) 0%, rgba(0, 255, 247, 0.10) 48%, transparent 78%),
+          radial-gradient(ellipse 75% 180px at 82% 20%, rgba(7, 97, 181, 0.42) 0%, rgba(7, 97, 181, 0.12) 50%, transparent 80%),
+          radial-gradient(ellipse 80% 200px at 50% 0%, rgba(255, 0, 128, 0.18) 0%, rgba(0, 0, 0, 0) 68%),
+          linear-gradient(180deg, rgba(16, 36, 62, 0.96) 0%, rgba(6, 18, 28, 0.98) 100%);
         border-radius: 0;
         border-left: 0;
         border-right: 0;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.14);
         justify-content: space-between;
         padding: 8px 14px;
       }
@@ -1110,7 +1122,11 @@
         right: 0;
         width: min(320px, 86vw);
         height: 100vh;
-        background: #090b0f;
+        background:
+          radial-gradient(ellipse 80% 220px at 18% 12%, rgba(0, 255, 247, 0.34) 0%, rgba(0, 255, 247, 0.10) 48%, transparent 78%),
+          radial-gradient(ellipse 80% 240px at 82% 18%, rgba(7, 97, 181, 0.42) 0%, rgba(7, 97, 181, 0.12) 50%, transparent 80%),
+          radial-gradient(ellipse 85% 260px at 50% 0%, rgba(255, 0, 128, 0.18) 0%, rgba(0, 0, 0, 0) 68%),
+          linear-gradient(180deg, rgba(16, 36, 62, 0.98) 0%, rgba(6, 18, 28, 0.99) 100%);
         backdrop-filter: blur(14px);
         border-left: 1px solid rgba(255, 255, 255, 0.14);
         flex-direction: column;
@@ -1181,7 +1197,7 @@
         justify-content: space-between;
         padding: 12px 14px;
         border-radius: 12px;
-        background: rgba(255, 255, 255, 0.04);
+        background: rgba(255, 255, 255, 0.05);
       }
 
       .nav-menu > li > a.nav-cta-pill {
@@ -1194,7 +1210,7 @@
         display: none;
         position: static;
         box-shadow: none;
-        background: rgba(255, 255, 255, 0.04);
+        background: rgba(6, 18, 28, 0.65);
         border: 1px solid rgba(255, 255, 255, 0.12);
         margin-top: 6px;
         padding: 6px;
@@ -1286,7 +1302,7 @@
     </div>
   </header>
 
-  <!-- Menú Negro Flotante (PC) / Cajón Deslizable (Móvil) -->
+  <!-- Menú Flotante (PC) / Cajón Deslizable (Móvil) -->
   <nav class="nav-wrapper" id="mainNav" aria-label="Navegación principal">
     <div class="container nav-inner">
       <a href="#top" class="nav-brand-mini" aria-label="Ir arriba">Discover your brilliance</a>
@@ -1526,7 +1542,7 @@
 
   <script>
     (function() {
-      // 1. Menú negro (cajón en móvil con botón ocultar y logo encima)
+      // 1. Menú (cajón en móvil con botón ocultar y logo encima)
       const navToggle = document.getElementById('navToggle');
       const navToggleIcon = document.getElementById('navToggleIcon');
       const drawerCloseBtn = document.getElementById('drawerCloseBtn');
